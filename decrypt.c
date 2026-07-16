@@ -55,12 +55,11 @@ close(fd);
        
         dataDecrypt = ((c- ' ' - key + 95) % 95) + ' ';
         fprintf(fd_cleanPtr, "%c", dataDecrypt, size);
-        printf("%c", dataDecrypt);
         stringPtr++;
     }
     dataDecrypt = 0;
     printf("\n");
     fclose(fd_cleanPtr);
-    printf("The information was successfully decrypte\n")
+    printf("The information was successfully decrypte\n");
 }
 
